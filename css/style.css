@@ -1,0 +1,109 @@
+body {
+  font-family: "Yu Gothic", sans-serif;
+  background: #f7faff;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  height: 100vh;
+}
+
+.main {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#adminButton {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+#adminButton:hover {
+  background: #0056c7;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  margin: 120px auto;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+.modal-content input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.modal-content button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #007BFF;
+  color: white;
+  cursor: pointer;
+}
+.modal-content button:hover {
+  background: #0056c7;
+}
+#errorMsg {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 6px;
+}
+.status, .notify {
+  margin: 20px auto;
+  width: 80%;
+  max-width: 500px;
+  text-align: left;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.status h2, .notify h2 {
+  color: #007BFF;
+}
+
+#notifyList {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+#notifyList li {
+  background: #f0f8ff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+}
+.aoppi-img {
+  width: 180px;
+  display: block;
+  margin: 0 auto 20px;
+  animation: gentle 3s ease-in-out infinite;
+}
+
+/* やさしく上下に揺れるアニメーション */
+@keyframes gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
